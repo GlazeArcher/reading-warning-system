@@ -1,0 +1,31 @@
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# VSCode
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Java / Spring Boot
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# Node / Vue
+frontend/node_modules/
+frontend/dist/
+
+# Python
+python-service/__pycache__/
+python-service/.venv/
+python-service/venv/
+python-service/*.pyc
+
+# Env files
+.env
+.env.*
