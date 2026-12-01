@@ -21,10 +21,14 @@ frontend/node_modules/
 frontend/dist/
 
 # Python
-python-service/__pycache__/
+__pycache__/
+*.pyc
 python-service/.venv/
 python-service/venv/
-python-service/*.pyc
+/python-service/output/
+
+# Runtime uploads
+/uploads/
 
 # Env files
 .env
